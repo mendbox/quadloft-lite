@@ -1,0 +1,7 @@
+dist/
+__pycache__/
+*.blend1
+*.pyc
+.DS_Store
+tests/out*/
+tests/

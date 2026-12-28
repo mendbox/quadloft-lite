@@ -1,0 +1,10 @@
+schema_version = "1.0.0"
+id = "quadloft_lite"
+version = "1.0.1"
+name = "QuadLoft Lite - Surface from Curves"
+tagline = "Free live quad surface from curves"
+maintainer = "Mendbox Studio <support@mendboxstudio.com>"
+type = "add-on"
+blender_version_min = "4.5.0"
+website = "https://mendboxstudio.com/addons/quadloft"
+license = ["SPDX:GPL-3.0-or-later"]
